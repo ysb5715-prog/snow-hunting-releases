@@ -1,0 +1,8 @@
+# Install separately from the preserved GPU development environment.
+-c constraints-release.txt
+-r requirements-gpu.txt
+Pillow==13.0.0
+opencv-python==5.1.0.95
+numpy==2.5.4
+pyinstaller==6.22.3
+cryptography==46.0.7
